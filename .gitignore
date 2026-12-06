@@ -1,0 +1,4 @@
+data/*.edf
+data/S*/
+__pycache__/
+venv/
